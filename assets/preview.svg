@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Brand identity skill workflow preview</title>
+  <desc id="desc">A black and white rough diagram showing the workflow from brief to brand system.</desc>
+  <rect width="1200" height="630" fill="#fffdf9"/>
+  <g stroke="#111" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 41h1132v548H34z"/>
+    <path d="M70 88h202v118H70z"/>
+    <path d="M351 88h224v118H351z"/>
+    <path d="M656 88h214v118H656z"/>
+    <path d="M931 88h204v118H931z"/>
+    <path d="M117 312h220v160H117z"/>
+    <path d="M479 312h242v160H479z"/>
+    <path d="M845 312h232v160H845z"/>
+    <path d="M272 144c25 6 43 9 71 0"/>
+    <path d="M575 145c21 6 44 7 81 0"/>
+    <path d="M872 145c18 5 37 5 59 0"/>
+    <path d="M338 392c36 8 71 8 141 0"/>
+    <path d="M723 392c35 7 75 8 122 0"/>
+    <path d="M1078 392c31 7 55 9 84 0"/>
+    <path d="M272 148h76"/>
+    <path d="M577 148h70"/>
+    <path d="M874 148h51"/>
+    <path d="M340 392h128"/>
+    <path d="M730 392h107"/>
+    <path d="M1081 392h73"/>
+    <path d="M230 207l-37 89"/>
+    <path d="M469 207l-111 89"/>
+    <path d="M769 207l-132 89"/>
+    <path d="M1036 207l-63 89"/>
+    <path d="M337 472l89 70"/>
+    <path d="M720 472l76 70"/>
+  </g>
+  <g fill="#111" font-family="Courier New, monospace">
+    <text x="74" y="76" font-size="18">CODEx SKILL</text>
+    <text x="92" y="126" font-size="24">1. Brand brief</text>
+    <text x="92" y="160" font-size="18">name • audience</text>
+    <text x="92" y="184" font-size="18">tagline • personality</text>
+
+    <text x="356" y="76" font-size="18">LOCK DIRECTION</text>
+    <text x="374" y="126" font-size="24">2. Palette + type</text>
+    <text x="382" y="160" font-size="18">logo idea</text>
+    <text x="382" y="184" font-size="18">icon plan</text>
+
+    <text x="662" y="76" font-size="18">IMAGE PASS</text>
+    <text x="684" y="126" font-size="24">3. Reference board</text>
+    <text x="685" y="160" font-size="18">logo • swatches</text>
+    <text x="687" y="184" font-size="18">icons • textures</text>
+
+    <text x="937" y="76" font-size="18">CLEANUP</text>
+    <text x="978" y="126" font-size="24">4. Assets</text>
+    <text x="950" y="160" font-size="18">crop • upscale</text>
+    <text x="947" y="184" font-size="16">background removal</text>
+
+    <text x="125" y="298" font-size="18">REUSABLE OUTPUT</text>
+    <text x="155" y="356" font-size="28">5. Branding skill</text>
+    <text x="153" y="392" font-size="18">markdown system</text>
+    <text x="154" y="416" font-size="18">for future projects</text>
+
+    <text x="486" y="298" font-size="18">SHOW YOUR WORK</text>
+    <text x="516" y="356" font-size="28">6. HTML showcase</text>
+    <text x="515" y="392" font-size="18">real assets only</text>
+    <text x="516" y="416" font-size="18">verify in browser</text>
+
+    <text x="852" y="298" font-size="18">SHIP IT</text>
+    <text x="888" y="356" font-size="25">7. Final system</text>
+    <text x="892" y="392" font-size="16">palette • type • icons</text>
+    <text x="892" y="416" font-size="16">page • prompts • rules</text>
+
+    <text x="82" y="564" font-size="24">Build a brand system you can reuse, not just a pretty one-off.</text>
+  </g>
+</svg>
